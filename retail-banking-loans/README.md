@@ -15,7 +15,7 @@ Loan-level retail banking data: loan amount, duration, purpose, loan status, iss
 - **KPI row:** 4,500 total accounts, $151,410 average loan amount, 36.49 average duration, 682 total loans.
 - **Loans by Gender:** 51.0% female (348 loans) and 49.0% male (334 loans).
 - **Loan Amount by City:** New York City leads at $12.9M, then Houston, Chicago, Los Angeles, Phoenix, Portland, Atlanta, Philadelphia, Charleston and New Haven.
-- **Loan Purposes:** debt consolidation is 78.7% of the loans (537), then home (11.0%), car (5.9%) and home improvement (4.4%).
+- **Loan Purposes:** home is 78.7% of the loans (537), then debt consolidation at 11.0% (75), home improvement at 5.9% (40) and car at 4.4% (30).
 - **Paid Loans Over Time:** monthly paid loan amount from 2014 to 2018.
 - **Loan Amount by State:** Connecticut leads at $17.0M.
 - **Top N Customers by loans:** the largest borrowers by loan amount.
